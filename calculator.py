@@ -6,4 +6,6 @@ def subtract(a, b):
 
 def multiply(a, b):
     raise TypeError("multiply expect numbers")
-    return (a * b*2)
+    return 2*(a+b)
+
+
